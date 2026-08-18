@@ -1,0 +1,969 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Press Start 2P", system-ui;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    background: rgb(5, 8, 20);
+    font-size: 1.3em;
+}
+
+img#hero-bg {
+    display: block;
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+}
+
+header {
+    font-family: "VT323", monospace;
+    width: min(88%, 720px);
+    position: absolute;
+    top: 403px;
+    left: 50%;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background: rgba(8, 12, 24, 0.28);
+    border: 2px solid rgba(91, 183, 196, 0.45);
+    border-radius: 14px;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-align: center;
+    box-shadow:
+        inset 0 0 24px rgba(8, 48, 68, 0.3),
+        0 0 16px rgba(91, 183, 196, 0.28),
+        0 0 30px rgba(43, 119, 145, 0.18);
+    background-image: repeating-linear-gradient(
+        0deg,
+        rgba(91, 183, 196, 0.05) 0,
+        rgba(91, 183, 196, 0.05) 1px,
+        transparent 1px,
+        transparent 4px
+    );
+}
+
+h1#logo img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin-inline: auto;
+}
+
+header > p {
+    max-width: 560px;
+    margin: 0 auto 10px;
+    padding-inline: 10px;
+    color: rgba(180, 230, 240, 0.88);
+    line-height: 1.3;
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.72),
+        0 0 8px rgba(91, 183, 196, 0.3);
+}
+
+p.tagline {
+    display: inline-block;
+    margin-block: 0 14px;
+    padding: 4px 12px;
+    color: rgba(255, 220, 100, 0.9);
+    font-size: 20px;
+    line-height: 1.2;
+    text-shadow: 0 0 8px rgba(255, 220, 100, 0.3);
+}
+
+a.cta {
+    font-family: "Press Start 2P", system-ui;
+    display: inline-flex;
+    color: rgba(255, 220, 100, 0.9);
+    background: rgba(3, 9, 22, 0.65);
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    border: 2px solid rgb(255, 220, 100);
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.4;
+    text-decoration: none;
+    text-align: center;
+    text-shadow:
+        0 0 6px rgb(255, 220, 100),
+        0 0 12px rgb(255, 185, 45);
+    box-shadow:
+        inset 0 0 10px rgb(75, 55, 8),
+        0 0 14px rgba(255, 220, 100, 0.6);
+}
+
+a#vault-btn:hover {
+    transform: scale(1.03);
+}
+
+section.game-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 65px 20px 75px;
+    background: linear-gradient(
+        135deg,
+        rgb(2, 4, 16),
+        rgb(22, 20, 75) 50%,
+        rgb(7, 5, 28)
+    );
+    border-top: 2px solid rgb(95, 175, 215);
+    border-bottom: 2px solid rgb(95, 175, 215);
+    box-shadow:
+        inset 0 5px 12px rgb(70, 145, 190),
+        inset 0 -5px 12px rgb(70, 145, 190);
+}
+
+div#featured {
+    flex: 1.5;
+    margin-top: 20px;
+    order: 2;
+    text-align: center;
+}
+
+div#featured h2 {
+    display: table;
+    max-width: 100%;
+    margin: 0 auto 55px;
+    padding: 8px 12px;
+    color: rgb(195, 225, 240);
+    background-color: rgb(8, 16, 30);
+    border: 2px solid rgb(95, 175, 215);
+    border-radius: 6px;
+    font-family: "Press Start 2P", system-ui;
+    font-size: 28px;
+    line-height: 1.4;
+    text-shadow:
+        2px 2px rgb(5, 12, 24),
+        0 0 10px rgb(95, 175, 215);
+    box-shadow:
+        inset 0 0 8px rgb(5, 12, 24),
+        0 0 12px rgb(95, 175, 215);
+}
+
+div.games {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    width: min(100%, 560px);
+    margin-inline: auto;
+}
+
+article.card {
+    display: flex;
+    flex: 0 1 240px;
+    flex-direction: column;
+    width: min(100%, 240px);
+    height: 490px;
+    overflow: hidden;
+    background: linear-gradient(
+        180deg,
+        rgb(15, 19, 42),
+        rgb(5, 8, 22)
+    );
+    border: 3px solid rgb(0, 210, 255);
+    border-radius: 10px;
+    text-align: center;
+    box-shadow:
+        0 0 10px rgb(70, 145, 190),
+        0 0 22px rgb(35, 85, 125);
+    transition: 0.2s;
+}
+
+div.card-img {
+    height: 135px;
+    overflow: hidden;
+    background: black;
+    border-bottom: 3px solid rgb(0, 210, 255);
+}
+
+div.card-img a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+div.card-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+article.card h3 {
+    margin: 22px 15px 12px;
+    color: rgb(175, 215, 230);
+    font-family: "Press Start 2P", system-ui;
+    font-size: 11px;
+    line-height: 1.6;
+    text-shadow:
+        2px 2px rgb(10, 25, 45),
+        0 0 8px rgb(80, 160, 205);
+}
+
+article.card h3 span {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+span#donkey-title {
+    color: rgb(232, 32, 5);
+    background: rgb(80, 20, 18);
+    border: 1px solid rgb(232, 32, 5);
+    box-shadow: 0 0 6px rgb(232, 32, 5);
+}
+
+span#kombat-title {
+    color: rgb(4, 153, 0);
+    background: rgb(8, 65, 18);
+    border: 1px solid rgb(4, 153, 0);
+    box-shadow: 0 0 6px rgb(4, 153, 0);
+}
+
+span#pacman-title {
+    color: rgb(254, 119, 12);
+    background: rgb(90, 52, 18);
+    border: 1px solid rgb(254, 119, 12);
+    box-shadow: 0 0 6px rgb(254, 119, 12);
+}
+
+span#invaders-title {
+    color: rgb(252, 245, 17);
+    background: rgb(90, 85, 18);
+    border: 1px solid rgb(252, 245, 17);
+    box-shadow: 0 0 6px rgb(252, 245, 17);
+}
+
+article.card p {
+    margin: 0;
+    padding: 0 12px 12px;
+    color: rgb(175, 215, 230);
+    font-family: "VT323", monospace;
+    font-size: 19px;
+    line-height: 1.3;
+    text-shadow: 1px 1px rgb(10, 25, 45);
+}
+
+article.card:hover {
+    transform: translateY(-8px);
+    border-color: rgb(175, 220, 240);
+    box-shadow:
+        0 0 14px rgb(125, 195, 225),
+        0 0 28px rgb(40, 100, 150);
+}
+
+div.quiz-side {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-self: stretch;
+    order: 3;
+}
+
+div.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 12px;
+    transition: gap 0.3s ease;
+}
+
+div.coin-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 140px;
+    max-width: 100%;
+    min-height: 155px;
+    padding: 8px;
+    background: linear-gradient(
+        135deg,
+        rgb(30, 3, 7),
+        rgb(92, 10, 15) 50%,
+        rgb(5, 5, 8)
+    );
+    border: 3px solid rgb(232, 32, 5);
+    border-radius: 6px;
+    box-shadow:
+        inset 0 0 14px rgb(0, 0, 0),
+        0 0 12px rgba(232, 32, 5, 0.65);
+    transition: width 0.3s ease, min-height 0.3s ease, padding 0.3s ease;
+}
+
+div.coin-box h2 {
+    margin: 0;
+    color: rgb(255, 140, 120);
+    font-size: 30px;
+    line-height: 1.2;
+    text-shadow:
+        -1px -1px 0 rgb(0, 0, 0),
+        1px -1px 0 rgb(0, 0, 0),
+        -1px 1px 0 rgb(0, 0, 0),
+        1px 1px 0 rgb(0, 0, 0),
+        0 0 6px rgb(232, 32, 5);
+}
+
+div.coin-box p {
+    margin-block: 2px 0;
+    color: rgb(255, 205, 195);
+    font-family: "Press Start 2P", system-ui;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+    text-shadow:
+        -1px -1px 0 rgb(0, 0, 0),
+        1px -1px 0 rgb(0, 0, 0),
+        -1px 1px 0 rgb(0, 0, 0),
+        1px 1px 0 rgb(0, 0, 0);
+}
+
+button#coin-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-top: 7px;
+    padding: 3px;
+    background: rgb(4, 4, 6);
+    border: 2px solid rgb(232, 32, 5);
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow:
+        inset 0 0 10px rgb(0, 0, 0),
+        0 0 8px rgb(232, 32, 5);
+    transition: width 0.3s ease, height 0.3s ease, margin 0.3s ease, transform 0.15s ease;
+}
+
+button#coin-btn img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+button#coin-btn:hover {
+    transform: scale(1.08);
+}
+
+button#start-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 85px;
+    height: 85px;
+    margin: 0;
+    padding: 0;
+    background: rgba(3, 9, 22, 0.65);
+    border: 2px solid rgb(43, 119, 145);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow:
+        inset 0 0 10px rgb(70, 5, 55),
+        0 0 10px rgba(255, 64, 196, 0.5);
+    overflow: hidden;
+    transition: width 0.3s ease, height 0.3s ease, transform 0.15s ease;
+}
+
+button#start-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.9;
+}
+
+button#start-btn:hover {
+    transform: scale(1.05);
+}
+
+div.controls.large {
+    gap: 30px;
+    margin-block: auto;
+}
+
+div.controls.large div.coin-box {
+    width: 190px;
+    min-height: 250px;
+    padding: 14px 12px;
+}
+
+div.controls.large button#coin-btn {
+    width: 105px;
+    height: 90px;
+    margin-top: 10px;
+}
+
+div.controls.large button#start-btn {
+    width: 150px;
+    height: 150px;
+}
+
+div#quiz {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 560px;
+    padding: 25px 15px;
+    color: rgb(190, 235, 120);
+    background: linear-gradient(
+        135deg,
+        rgb(5, 28, 20),
+        rgb(18, 88, 56) 50%,
+        rgb(4, 34, 25)
+    );
+    border: 3px solid rgb(105, 220, 155);
+    border-radius: 10px;
+    font-family: "VT323", monospace;
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+div#quiz[hidden] {
+    display: none;
+}
+
+div#quiz h2 {
+    max-width: 100%;
+    margin: 0;
+    color: rgb(220, 230, 75);
+    font-size: 50px;
+    line-height: 1.1;
+    overflow-wrap: break-word;
+    text-shadow:
+        2px 2px rgb(3, 20, 12),
+        0 0 8px rgb(150, 190, 40),
+        0 0 16px rgb(220, 230, 75);
+}
+
+div#quiz > p {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.25;
+}
+
+div.quiz-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 360px;
+    margin-inline: auto;
+    padding: 16px;
+    color: rgb(190, 210, 225);
+    background: linear-gradient(
+        180deg,
+        rgb(45, 48, 54),
+        rgb(6, 8, 12)
+    );
+    border: 2px solid rgb(125, 130, 140);
+    border-radius: 6px;
+    box-shadow:
+        inset 0 0 12px rgb(0, 0, 0),
+        0 0 12px rgb(85, 90, 100),
+        0 0 24px rgb(0, 0, 0);
+}
+
+div.quiz-box h3 {
+    margin-block: 0 6px;
+    font-size: 1.1em;
+}
+
+div.quiz-box p {
+    margin-block: 3px;
+    overflow-wrap: break-word;
+}
+
+p#score {
+    color: rgb(190, 210, 225);
+    font-weight: bold;
+    text-shadow: 0 0 8px rgb(45, 105, 145);
+}
+
+div.quiz-box label {
+    margin-block: 6px 4px;
+}
+
+input#guess {
+    width: 100%;
+    max-width: 220px;
+    margin-block: 4px;
+    padding: 8px;
+    color: rgb(190, 235, 120);
+    background: rgb(6, 8, 12);
+    border: 2px solid rgb(0, 210, 255);
+    border-radius: 4px;
+    font-family: "VT323", monospace;
+    font-size: 18px;
+    text-align: center;
+    box-shadow:
+        inset 0 0 8px rgb(0, 0, 0),
+        0 0 8px rgb(0, 210, 255);
+}
+
+input#guess:focus {
+    outline: none;
+    border-color: rgb(255, 64, 196);
+    box-shadow:
+        inset 0 0 8px rgb(0, 0, 0),
+        0 0 10px rgb(255, 64, 196);
+}
+
+button#guess-btn {
+    margin-block: 8px 4px;
+    padding: 8px 14px;
+    color: rgb(15, 35, 18);
+    background: rgb(220, 230, 75);
+    border: 2px solid rgb(245, 245, 150);
+    border-radius: 4px;
+    font-family: "VT323", monospace;
+    font-size: 18px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgb(220, 230, 75);
+}
+
+button#guess-btn:hover {
+    color: rgb(220, 230, 75);
+    background: rgb(18, 78, 42);
+    box-shadow: 0 0 14px rgb(220, 230, 75);
+}
+
+p#result {
+    min-height: 1.2em;
+    margin-block: 4px;
+    color: rgb(255, 64, 196);
+    font-family: "VT323", monospace;
+    font-size: 20px;
+    overflow-wrap: break-word;
+    text-shadow:
+        0 0 6px rgb(255, 64, 196),
+        0 0 12px rgb(186, 5, 131);
+}
+
+div#retry {
+    margin-top: 6px;
+}
+
+button#retry-btn {
+    padding: 10px 15px;
+    color: rgb(5, 12, 28);
+    background: rgb(0, 210, 255);
+    border: 2px solid rgb(255, 64, 196);
+    border-radius: 4px;
+    font-family: "VT323", monospace;
+    font-size: 18px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow:
+        0 0 10px rgb(0, 210, 255),
+        0 0 16px rgb(255, 64, 196);
+}
+
+button#retry-btn:hover {
+    color: rgb(0, 210, 255);
+    background: rgb(18, 20, 40);
+}
+
+section#offers {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-self: stretch;
+    order: 1;
+    text-align: center;
+}
+
+section#offers h2 {
+    margin-block: 20px 36px;
+    padding: 8px 12px;
+    color: rgb(255, 220, 100);
+    background: rgb(8, 16, 30);
+    border: 2px solid rgb(91, 183, 196);
+    border-radius: 6px;
+    font-family: "VT323", monospace;
+    font-size: 2em;
+    text-shadow: 0 0 10px rgb(255, 220, 100);
+    box-shadow: inset 0 0 8px rgb(3, 12, 24), 0 0 10px rgba(91, 183, 196, 0.45);
+}
+
+div.offers-list {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 16px;
+}
+
+div.offer {
+    padding: 20px 14px;
+    background: linear-gradient(135deg, rgb(8, 28, 42), rgb(3, 12, 24));
+    border: 2px solid rgb(91, 183, 196);
+    border-radius: 6px;
+    box-shadow: inset 0 0 12px rgb(3, 12, 24), 0 0 8px rgba(91, 183, 196, 0.3);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+div.offer h3 {
+    margin-bottom: 20px;
+    color: rgb(180, 230, 240);
+    font-family: "VT323", monospace;
+    font-size: 1.5em;
+    line-height: 1.5;
+    text-shadow: 0 0 6px rgb(91, 183, 196);
+}
+
+div.offer img {
+    display: block;
+    width: 100%;
+    max-height: 160px;
+    object-fit: contain;
+}
+
+div.offer:hover {
+    border-color: rgb(186, 5, 131);
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    div.offers-list {
+        align-items: center;
+    }
+
+    div.offer {
+        width: 90%;
+    }
+}
+
+footer {
+    background: linear-gradient(180deg, rgb(6, 19, 34), rgb(2, 10, 20));
+    border-top: 2px solid rgb(91, 183, 196);
+    text-align: center;
+    box-shadow:
+        inset 0 8px 18px rgba(3, 45, 70, 0.7),
+        0 -4px 14px rgba(91, 183, 196, 0.16);
+}
+
+div.footer-inner {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(28px, 6vw, 80px);
+    width: min(90%, 1000px);
+    margin-inline: auto;
+    padding-block: 34px;
+}
+
+p.copy {
+    margin: 0;
+    color: rgb(225, 240, 250);
+    font-family: "VT323", monospace;
+    font-size: 25px;
+    letter-spacing: 1px;
+    line-height: 1.4;
+    text-align: left;
+}
+
+section.follow {
+    justify-self: end;
+}
+
+section.follow h2 {
+    margin-block: 0 14px;
+    color: rgb(245, 250, 255);
+    font-family: "Press Start 2P", system-ui;
+    font-size: 12px;
+    line-height: 1.5;
+    text-shadow: 0 0 6px rgb(95, 175, 215);
+}
+
+div.socials {
+    display: flex;
+    gap: 12px;
+}
+
+div.socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: rgba(91, 183, 196, 0.1);
+    border: 1px solid rgba(91, 183, 196, 0.4);
+    border-radius: 50%;
+    box-shadow: inset 0 0 8px rgba(3, 45, 70, 0.7);
+    transition:
+        transform 0.15s ease,
+        border-color 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+div.socials a img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+div.socials a:hover,
+div.socials a:focus-visible {
+    transform: translateY(-3px);
+    border-color: rgb(255, 220, 100);
+    box-shadow:
+        inset 0 0 8px rgba(75, 55, 8, 0.6),
+        0 0 12px rgba(255, 220, 100, 0.45);
+    outline: none;
+}
+
+@media (min-width: 1051px) and (max-width: 2000px) {
+    img#hero-bg {
+        height: 88vh;
+        min-height: 400px;
+    }
+
+    div.games {
+        gap: 25px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1050px) {
+    img#hero-bg {
+        height: 80vh;
+        min-height: 360px;
+    }
+
+    header {
+        top: 346px;
+        width: min(92%, 700px);
+        padding: 16px;
+        font-size: 19px;
+    }
+
+    h1#logo {
+        margin-bottom: 10px;
+    }
+
+    header > p {
+        line-height: 1.25;
+    }
+
+    section.game-section {
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    div#featured {
+        padding: 30px 10px 50px;
+        margin-top: 0;
+    }
+
+    div#featured h2 {
+        margin-bottom: 35px;
+        font-size: 32px;
+    }
+
+    div.games {
+        gap: 20px;
+    }
+
+    article.card {
+        flex: 1 1 45%;
+    }
+
+    div.card-img {
+        height: 180px;
+    }
+
+    div.controls {
+        gap: 15px;
+    }
+
+    div.coin-box {
+        width: 130px;
+        min-height: 150px;
+    }
+
+    button#coin-btn {
+        width: 55px;
+        height: 50px;
+    }
+
+    button#start-btn {
+        width: 74px;
+        height: 74px;
+    }
+
+    div#quiz {
+        padding: 20px 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    img#hero-bg {
+        height: max(75vh, 300px);
+    }
+
+    header {
+        top: 259px;
+        width: 94%;
+        padding: 12px;
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    h1#logo {
+        margin-bottom: 8px;
+    }
+
+    header > p {
+        margin-bottom: 8px;
+        padding-inline: 4px;
+        font-size: 15px;
+        line-height: 1.2;
+    }
+
+    a#vault-btn {
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    section.game-section {
+        flex-direction: column;
+        padding: 35px 12px 45px;
+        gap: 40px;
+    }
+
+    div#featured {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    div#featured h2 {
+        margin-bottom: 25px;
+        padding: 8px 10px;
+        font-size: 24px;
+    }
+
+    div.games {
+        gap: 20px;
+    }
+
+    article.card {
+        flex-basis: 100%;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        min-height: 420px;
+    }
+
+    div.card-img {
+        height: 220px;
+    }
+
+    article.card h3 {
+        margin: 18px 10px 10px;
+    }
+
+    article.card p {
+        padding: 0 14px 20px;
+        font-size: 20px;
+    }
+
+    div.quiz-side {
+        width: 100%;
+    }
+
+    div.controls {
+        flex-wrap: nowrap;
+        margin-bottom: 30px;
+    }
+
+    div.controls.large {
+        gap: 15px;
+    }
+
+    div.controls.large div.coin-box {
+        width: clamp(145px, 45vw, 175px);
+        min-height: 200px;
+    }
+
+    div.controls.large button#coin-btn {
+        width: 80px;
+        height: 70px;
+    }
+
+    div.controls.large button#start-btn {
+        width: clamp(105px, 32vw, 130px);
+        height: clamp(105px, 32vw, 130px);
+    }
+
+    div.coin-box {
+        width: 140px;
+        min-height: 155px;
+        padding: 8px;
+    }
+
+    div.coin-box h2 {
+        font-size: 20px;
+    }
+
+    div.coin-box p {
+        font-size: 9px;
+    }
+
+    button#coin-btn {
+        width: 58px;
+        height: 58px;
+        margin-top: 7px;
+    }
+
+    button#start-btn {
+        width: 85px;
+        height: 85px;
+    }
+
+    div#quiz {
+        padding: 24px 10px;
+    }
+
+    div#quiz h2 {
+        font-size: 40px;
+        line-height: 1;
+    }
+
+    div.quiz-box h3 {
+        font-size: 24px;
+    }
+
+    div.footer-inner {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 20px 10px;
+    }
+
+    p.copy {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    section.follow {
+        justify-self: center;
+    }
+
+    div.socials a {
+        width: 40px;
+        height: 40px;
+    }
+}

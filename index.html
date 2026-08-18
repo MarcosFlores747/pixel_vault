@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=VT323&amp;display=swap" rel="stylesheet">
+    <link rel="icon" href="icons/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <img src="images/background.png" id="hero-bg" alt="Retro arcade background">
+
+    <header>
+        <h1 id="logo">
+            <img src="images/logo.png" alt="Pixel Vault Logo">
+        </h1>
+        
+        <p>Classic games, retro consoles, collectibles, and full-size arcade machines.</p>
+
+        <p class="tagline"><q>Retro Gaming Lives Here.</q></p>
+
+        <a href="#offers" class="cta" id="vault-btn">Enter the Vault</a>
+    </header>
+
+    <section class="game-section">
+        <div id="featured">
+            <h2>Featured Games</h2>
+
+            <div class="games">
+
+                <article class="card">
+                    <div class="card-img">
+                        <a href="https://en.wikipedia.org/wiki/Donkey_Kong" target="_blank" rel="noopener noreferrer">
+                            <img src="game_img/donkey_kong.png" alt="Donkey Kong arcade game">
+                        </a>
+                    </div>
+                    <h3><span id="donkey-title">Donkey Kong</span></h3>
+                    <p>Climb platforms and ladders, dodge barrels, and rescue Pauline from Donkey Kong.</p>
+                    <p>Genre: Platform</p>
+                    <p><q>Barrels are just very round obstacles.</q></p>
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <a href="https://en.wikipedia.org/wiki/Mortal_Kombat" target="_blank" rel="noopener noreferrer">
+                            <img src="game_img/mortal_kombat.png" alt="Mortal Kombat arcade game">
+                        </a>
+                    </div>
+                    <h3><span id="kombat-title">Mortal Kombat</span></h3>
+                    <p>Battle opponents in one-on-one matches using punches, kicks, special moves, and Fatalities.</p>
+                    <p>Genre: Fighting</p>
+                    <p><q>Friendship ends at the health bar.</q></p>
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <a href="https://en.wikipedia.org/wiki/Pac-Man" target="_blank" rel="noopener noreferrer">
+                            <img src="game_img/pacman.png" alt="Pac-Man arcade game">
+                        </a>
+                    </div>
+                    <h3><span id="pacman-title">Pac-Man</span></h3>
+                    <p>Clear the maze by eating dots and Power Pellets while avoiding four colorful ghosts.</p>
+                    <p>Genre: Maze chase</p>
+                    <p><q>Four ghosts, one snack plan.</q></p>
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <a href="https://en.wikipedia.org/wiki/Space_Invaders" target="_blank" rel="noopener noreferrer">
+                            <img src="game_img/space_invaders.png" alt="Space Invaders arcade game">
+                        </a>
+                    </div>
+                    <h3><span id="invaders-title">Space Invaders</span></h3>
+                    <p>Move a laser cannon and shoot waves of descending aliens before they reach the ground.</p>
+                    <p>Genre: Fixed shooter</p>
+                    <p><q>Earth's defense budget: one laser.</q></p>
+                </article>
+
+            </div>
+        </div>
+
+        <div class="quiz-side">
+            <div class="controls large">
+                <div class="coin">
+                    <div class="coin-box">
+                        <h2>25&cent;</h2>
+                        <p>Insert Coins to Play</p>
+                        <button id="coin-btn" type="button">
+                            <img src="images/coin.gif" alt="Spinning gold coin">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="start">
+                    <button id="start-btn" type="button">
+                        <img src="images/start.png" alt="Start button">
+                    </button>
+                </div>
+            </div>
+
+            <div id="quiz" hidden>
+            <h2>Guess the Game</h2>
+            <p>Read the clue and guess the correct game.</p>
+
+            <div class="quiz-box">
+                <h3>Clue</h3>
+                <p id="clue">Your clue will appear here.</p>
+                <p id="score">Score: 0</p>
+                <p id="attempts"></p>
+                <div id="timer"></div>
+
+                <label for="guess">Your Guess:</label>
+                <input type="text" id="guess" placeholder="Enter game name">
+
+                <button id="guess-btn">Submit Guess</button>
+                <p id="result"></p>
+                <div id="retry"></div>
+            </div>
+            </div>
+        </div>
+
+        <section id="offers">
+            <h2>What We Offer</h2>
+
+            <div class="offers-list">
+
+                <div class="offer">
+                    <h3>Arcade Machines</h3>
+                    <img src="images/arcade_machine.png" alt="Classic arcade machine">
+                </div>
+
+                <div class="offer">
+                    <h3>Games & Consoles</h3>
+                    <img src="images/consoles.png" alt="Classic Nintendo, Sega, PlayStation, and Xbox consoles">
+                </div>
+
+                <div class="offer">
+                    <h3>Gaming Accessories</h3>
+                    <img src="images/accessories.png" alt="Retro gaming accessories">
+                </div>
+
+            </div>
+        </section>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <p class="copy">2026 &#8226; Pixel Vault&trade;</p>
+            <section class="follow">
+                <h2>Follow Us</h2>
+                <div class="socials">
+                    <a href="https://www.facebook.com/"><img src="icons/facebook.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/"><img src="icons/instagram.png" alt="Instagram"></a>
+                    <a href="https://www.youtube.com/"><img src="icons/youtube.png" alt="YouTube"></a>
+                    <a href="https://www.tiktok.com/"><img src="icons/tiktok.png" alt="TikTok"></a>
+                </div>
+            </section>
+        </div>
+    </footer>
+
+    <audio id="arcade-sound" src="sounds/arcade-start.mp3"></audio>
+    <audio id="coin-sound" src="sounds/coin.mp3"></audio>
+    <audio id="flawless" src="sounds/FV.mp3"></audio>
+    <audio id="vault-sound" src="sounds/vault.mp3"></audio>
+    
+    <script src="script.js" defer></script>
+
+</body>
+</html>
